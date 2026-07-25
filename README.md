@@ -1,5 +1,5 @@
 
-# LikeMoney 我爱记账 <img width="128" height="128" alt="foreground" src="https://github.com/user-attachments/assets/743a7f16-209e-4a92-a706-3551c1a4d467" />
+# LikeMoney <img width="50" height="50" alt="foreground" src="https://github.com/user-attachments/assets/743a7f16-209e-4a92-a706-3551c1a4d467" /> 我爱记账 
 一款 HarmonyOS（ArkTS/ArkUI）记账应用。新拟物（Neumorphism）设计风格 + 卡片堆叠布局，支持手动记账、月历明细、年度账单、回收站、CSV 导入导出，以及「桌面闪控球 → 截屏 → OCR / 大模型 → 自动记账」的自动记账链路。
 
 ## 功能
