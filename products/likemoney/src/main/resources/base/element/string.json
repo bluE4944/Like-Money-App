@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "LikeMoney 记账"
+    },
+    {
+      "name": "ability_desc",
+      "value": "LikeMoney 记账应用"
+    },
+    {
+      "name": "ability_label",
+      "value": "LikeMoney"
+    },
+    {
+      "name": "float_ball_reason",
+      "value": "用于在桌面显示闪控球，点击后可快速扫描屏幕自动记账"
+    },
+    {
+      "name": "screen_capture_reason",
+      "value": "用于截取付款成功页面，识别金额与商户完成自动记账"
+    }
+  ]
+}

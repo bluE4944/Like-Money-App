@@ -1,0 +1,42 @@
+- generic [ref=e5]:
+  - generic [ref=e10]:
+    - generic [ref=e12]:
+      - link [ref=e13]:
+        - /url: javascript:void(0);
+      - link "下载 App" [ref=e28] [cursor=pointer]:
+        - /url: /consumer/cn/huawei-app/
+    - generic [ref=e30]:
+      - link [ref=e31] [cursor=pointer]:
+        - /url: /consumer/cn/
+      - list [ref=e41]:
+        - listitem [ref=e42] [cursor=pointer]:
+          - link "探索" [ref=e45]:
+            - /url: /consumer/cn/discover/
+        - listitem [ref=e47] [cursor=pointer]:
+          - link "设计" [ref=e50]:
+            - /url: /consumer/cn/design/
+        - listitem [ref=e52] [cursor=pointer]:
+          - link "开发" [ref=e55]:
+            - /url: /consumer/cn/develop/
+        - listitem [ref=e57] [cursor=pointer]:
+          - link "分发" [ref=e60]:
+            - /url: /consumer/cn/distribute/
+        - listitem [ref=e62] [cursor=pointer]:
+          - link "推广与变现" [ref=e65]:
+            - /url: /consumer/cn/promote/
+        - listitem [ref=e67] [cursor=pointer]:
+          - link "生态合作" [ref=e70]:
+            - /url: /consumer/cn/cooperate/
+        - listitem [ref=e72] [cursor=pointer]:
+          - link "支持" [ref=e75]:
+            - /url: /consumer/cn/support/
+      - generic [ref=e77]:
+        - textbox "输入关键字搜索" [ref=e81]
+        - link "文档" [ref=e85] [cursor=pointer]:
+          - /url: /consumer/cn/doc/
+        - link "管理中心" [ref=e86] [cursor=pointer]:
+          - /url: /consumer/cn/console
+  - generic [ref=e167]:
+    - generic:
+      - generic:
+        - list

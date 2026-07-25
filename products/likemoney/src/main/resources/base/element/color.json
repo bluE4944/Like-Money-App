@@ -1,0 +1,28 @@
+{
+  "color": [
+    {
+      "name": "start_window_background",
+      "value": "#FFF6D9"
+    },
+    {
+      "name": "theme_yellow",
+      "value": "#FFD54F"
+    },
+    {
+      "name": "theme_yellow_light",
+      "value": "#FFF6D9"
+    },
+    {
+      "name": "expense_pink",
+      "value": "#FF7A9E"
+    },
+    {
+      "name": "text_main",
+      "value": "#333333"
+    },
+    {
+      "name": "text_sub",
+      "value": "#999999"
+    }
+  ]
+}
